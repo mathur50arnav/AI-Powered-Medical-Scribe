@@ -32,17 +32,8 @@ project is built to run on a standard computer / laptop using Python and specifi
 AI models so that the doctors do not need to rely on the availability of high-end computers / 
 laptops to use this to make their lives easier.
 
-The results show that the AI scribe works fast and accurately without needing an expensive 
-high-end computer / laptop. It can take a messy transcription and instantly turn it into a clean, 
-professional medical prescription. It also keeps data of the patient safe by running locally on 
-the doctor’s computer rather than sending private information over the internet to AI models 
-via API calls. But as most open-source AI Transcription models are trained on US accents the 
-model does struggles to understand the diverse Indian accents and languages. As most of the 
-transcription models are trained for normal conversational English and not trained to detect 
+The frontend.py file has a basic frontend developed by me using streamlit.
+The speaker_Id.py file is to initialize a voice as the doctor's voice and to save it a voice fingerprint so it can be recognized in the future.
+The voice to text.py file transcribes the voice of the doctor and saves it temporarily and in the end uses the transcription to generate final prescription which can be issued to the patient once the doctors review it makes sure everything is in order.
 
-medical terminologies and medicine names, the model does struggles to understand and 
-correctly transcribe difficult to pronounce terminologies and medicine names. 
-In conclusion, this technology can helps fix the problem of doctor burnout by taking away the 
-stress of paperwork. But the model needs to be trained more on some specific parts to increase 
-accuracy to understand the terminologies and also to make it understand the diverse accents and 
-languages spoken across India.
+
