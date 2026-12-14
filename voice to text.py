@@ -63,7 +63,7 @@ class MedicalScribe:
 
     def get_prescription(self):
 
-        print("\n\n--- 🩺 Processing Medical Transcript ---")
+        print("\n\n---Processing Medical Transcript---")
 
         # Filter duplicates and join
         clean_text = " ".join(list(dict.fromkeys(self.full_transcript)))
@@ -122,7 +122,6 @@ class MedicalScribe:
             self.is_running = False
             stream.stop_stream()
             stream.close()
-            # This is where the AttributeError was occurring; fixed by correct alignment
             self.get_prescription()
 
 
